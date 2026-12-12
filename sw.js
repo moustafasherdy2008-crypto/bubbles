@@ -1,5 +1,5 @@
 /* ===== فقاعات — service worker (يعمل أوفلاين بعد أول زيارة) ===== */
-var CACHE = 'bubbles-v1.0.0';
+var CACHE = 'bubbles-v1.0.3';
 
 var ASSETS = [
   './',
